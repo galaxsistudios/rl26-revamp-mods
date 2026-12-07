@@ -9,6 +9,7 @@ Mods for [RL26 Revamp](https://github.com/galaxsistudios/rl26-revamp-releases), 
 | Category | What's in it |
 | --- | --- |
 | [Kits](kits/README.md) | Season kit packs: older club, representative and international kits from 2017 and 2020 to 2024, split by season and competition. |
+| [Balls](balls/README.md) | Match balls from the older Rugby League games (2003 to 2017), one pack per game. |
 
 ## Installing a mod
 
@@ -30,6 +31,10 @@ Kit packs put their kits in each club's **Kit Library**, not straight onto the c
 
 After that, the kit can be worn like any of the club's other kits.
 
+## Using balls in the game
+
+Ball packs add their balls to Play Now's match settings, in the **Ball** row.
+
 ## Turning a mod off or removing it
 
 In the launcher's Mods window, untick a mod to turn it off, or select it and click **Remove**. Then click **Apply**.
@@ -37,8 +42,9 @@ A kit you already added to a club stays on that club.
 
 ## Played an earlier version?
 
-Before 0.0.20 these kits came with the Revamp itself. Since 0.0.20 they're downloads here, which makes the Revamp's own download and install smaller.
-If a club in your career or Academy was wearing one of them, that kit shows plain grey until you add the pack it comes from.
+Before 0.0.20 these kits and balls came with the Revamp itself. Since 0.0.20 they're downloads here, which makes the Revamp's own download and install smaller.
+If a club in your career or Academy was wearing one of the kits, that kit shows plain grey until you add the pack it comes from.
+A match set up with one of the balls goes back to the standard ball until you add its pack.
 
 ## Making your own mods
 
@@ -49,5 +55,6 @@ For guides and help, join the [RL26 Revamp Discord](https://discord.gg/CWkupaeVB
 
 - 2017 kits: from Rugby League Live 4, converted to Rugby League 26 by the RL26 Revamp.
 - 2020 to 2024 kits: converted to Rugby League 26 by the RL26 Revamp.
+- Balls: from Rugby League (PS2), Rugby League 3 (Wii) and Rugby League Live 1 to 4, converted to Rugby League 26 by the RL26 Revamp.
 
 Rugby League 26 and the teams' names and kits belong to their owners. This is a fan project, not connected to or approved by them.
