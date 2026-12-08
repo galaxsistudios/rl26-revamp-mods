@@ -1,6 +1,6 @@
 # Kits
 
-Season kit packs: kits from earlier seasons, one pack per season and competition. Each pack's page lists its kits and has a preview.
+Season kit packs: kits from earlier seasons, one pack per season and competition, plus community packs made by RL26 players (credited by name). Each pack's page lists its kits and has a preview.
 
 > Needs RL26 Revamp 0.0.20 or later. How to install: see the [main page](../README.md).
 
@@ -19,6 +19,12 @@ Kits go in the club's **Kit Library** (Academy > the club > Uniforms > KIT LIBRA
 | [QLD Cup](2017/qld-cup/README.md) | 28 | 12.1 MB | [revamp-kits-2017-qld-cup.zip](2017/qld-cup/revamp-kits-2017-qld-cup.zip) |
 | [Representative](2017/representative/README.md) | 3 | 2.3 MB | [revamp-kits-2017-representative.zip](2017/representative/revamp-kits-2017-representative.zip) |
 | [Super League](2017/super-league/README.md) | 24 | 15.1 MB | [revamp-kits-2017-super-league.zip](2017/super-league/revamp-kits-2017-super-league.zip) |
+
+## 2019
+
+| Pack | Kits | Size | Download |
+| --- | --- | --- | --- |
+| [NRL - by ajr1501](2019/nrl/README.md) | 34 | 5.4 MB | [ajr1501-kits-2019-nrl.zip](2019/nrl/ajr1501-kits-2019-nrl.zip) |
 
 ## 2020
 
