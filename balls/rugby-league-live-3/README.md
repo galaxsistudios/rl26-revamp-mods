@@ -1,6 +1,6 @@
 # Revamp Balls - Rugby League Live 3 (2015)
 
-19 balls, 8.1 MB. Needs RL26 Revamp 0.0.20 or later.
+19 balls, 8.4 MB. Needs RL26 Revamp 0.0.20 or later.
 
 **Download:** [revamp-balls-rugby-league-live-3.zip](revamp-balls-rugby-league-live-3.zip) (click it, then the download button). How to install: see the [main page](../../README.md).
 

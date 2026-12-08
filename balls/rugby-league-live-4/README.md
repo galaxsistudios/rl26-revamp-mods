@@ -1,6 +1,6 @@
 # Revamp Balls - Rugby League Live 4 (2017)
 
-21 balls, 19.0 MB. Needs RL26 Revamp 0.0.20 or later.
+21 balls, 19.1 MB. Needs RL26 Revamp 0.0.20 or later.
 
 **Download:** [revamp-balls-rugby-league-live-4.zip](revamp-balls-rugby-league-live-4.zip) (click it, then the download button). How to install: see the [main page](../../README.md).
 
