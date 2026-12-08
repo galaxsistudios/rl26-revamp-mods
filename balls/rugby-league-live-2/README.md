@@ -1,6 +1,6 @@
 # Revamp Balls - Rugby League Live 2 (2012-13)
 
-26 balls, 25.0 MB. Needs RL26 Revamp 0.0.20 or later.
+26 balls, 25.4 MB. Needs RL26 Revamp 0.0.20 or later.
 
 **Download:** [revamp-balls-rugby-league-live-2.zip](revamp-balls-rugby-league-live-2.zip) (click it, then the download button). How to install: see the [main page](../../README.md).
 
