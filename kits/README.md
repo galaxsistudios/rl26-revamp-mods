@@ -24,7 +24,7 @@ Kits go in the club's **Kit Library** (Academy > the club > Uniforms > KIT LIBRA
 
 | Pack | Kits | Size | Download |
 | --- | --- | --- | --- |
-| [NRL - by ajr1501](2019/nrl/README.md) | 34 | 5.4 MB | [ajr1501-kits-2019-nrl.zip](2019/nrl/ajr1501-kits-2019-nrl.zip) |
+| [NRL - by ajr1501](2019/nrl/README.md) | 34 | 5.6 MB | [ajr1501-kits-2019-nrl.zip](2019/nrl/ajr1501-kits-2019-nrl.zip) |
 
 ## 2020
 

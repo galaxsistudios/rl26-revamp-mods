@@ -1,6 +1,6 @@
 # 2019 NRL Kits by ajr1501
 
-34 kits, 5.4 MB. Needs RL26 Revamp 0.0.20 or later. Kits designed by **ajr1501**.
+34 kits, 5.6 MB. Needs RL26 Revamp 0.0.20 or later. Kits designed by **ajr1501**.
 
 **Download:** [ajr1501-kits-2019-nrl.zip](ajr1501-kits-2019-nrl.zip) (click it, then the download button). How to install: see the [main page](../../../README.md).
 
