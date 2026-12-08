@@ -8,7 +8,7 @@ Mods for [RL26 Revamp](https://github.com/galaxsistudios/rl26-revamp-releases), 
 
 | Category | What's in it |
 | --- | --- |
-| [Kits](kits/README.md) | Season kit packs: older club, representative and international kits from 2017 and 2020 to 2024, split by season and competition, plus the 2019 NRL kits by ajr1501. |
+| [Kits](kits/README.md) | Season kit packs: older club, representative and international kits from 2010 to 2024 (2010, 2012, 2013 and 2015 are works in progress, converted from Rugby League Live 1 to 3), split by season and competition, plus the 2019 NRL kits by ajr1501. |
 | [Balls](balls/README.md) | Match balls from the older Rugby League games (2003 to 2017), one pack per game. |
 
 ## Installing a mod

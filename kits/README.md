@@ -1,11 +1,65 @@
 # Kits
 
-Season kit packs: kits from earlier seasons, one pack per season and competition, plus community packs made by RL26 players (credited by name). Each pack's page lists its kits and has a preview.
+Season kit packs: kits from earlier seasons (2010 to 2024), one pack per season and competition, plus community packs made by RL26 players (credited by name). Each pack's page lists its kits and has a preview.
 
 > Needs RL26 Revamp 0.0.20 or later. How to install: see the [main page](../README.md).
 
 Kits go in the club's **Kit Library** (Academy > the club > Uniforms > KIT LIBRARY).
 
+
+## 2010 (WIP)
+
+Converted from Rugby League Live (2010). **Work in progress:** chests and backs are done, sleeves are still being refined.
+
+| Pack | Kits | Size | Download |
+| --- | --- | --- | --- |
+| [Championship](2010/championship/README.md) | 10 | 7.3 MB | [revamp-kits-2010-championship.zip](2010/championship/revamp-kits-2010-championship.zip) |
+| [Internationals](2010/internationals/README.md) | 8 | 4.2 MB | [revamp-kits-2010-internationals.zip](2010/internationals/revamp-kits-2010-internationals.zip) |
+| [League 1](2010/league-1/README.md) | 7 | 7.2 MB | [revamp-kits-2010-league-1.zip](2010/league-1/revamp-kits-2010-league-1.zip) |
+| [NRL](2010/nrl/README.md) | 53 | 36.2 MB | [revamp-kits-2010-nrl.zip](2010/nrl/revamp-kits-2010-nrl.zip) |
+| [Representative](2010/representative/README.md) | 3 | 2.7 MB | [revamp-kits-2010-representative.zip](2010/representative/revamp-kits-2010-representative.zip) |
+| [Super League](2010/super-league/README.md) | 22 | 17.4 MB | [revamp-kits-2010-super-league.zip](2010/super-league/revamp-kits-2010-super-league.zip) |
+
+## 2012 (WIP)
+
+Converted from Rugby League Live 2 (2012). **Work in progress:** chests and backs are done, sleeves are still being refined.
+
+| Pack | Kits | Size | Download |
+| --- | --- | --- | --- |
+| [Championship](2012/championship/README.md) | 20 | 25.7 MB | [revamp-kits-2012-championship.zip](2012/championship/revamp-kits-2012-championship.zip) |
+| [Championship 1](2012/championship-1/README.md) | 16 | 20.1 MB | [revamp-kits-2012-championship-1.zip](2012/championship-1/revamp-kits-2012-championship-1.zip) |
+| [Internationals](2012/internationals/README.md) | 6 | 6.6 MB | [revamp-kits-2012-internationals.zip](2012/internationals/revamp-kits-2012-internationals.zip) |
+| [NRL](2012/nrl/README.md) | 56 | 67.0 MB | [revamp-kits-2012-nrl.zip](2012/nrl/revamp-kits-2012-nrl.zip) |
+| [NSW Cup](2012/nsw-cup/README.md) | 12 | 12.4 MB | [revamp-kits-2012-nsw-cup.zip](2012/nsw-cup/revamp-kits-2012-nsw-cup.zip) |
+| [QLD Cup](2012/qld-cup/README.md) | 20 | 27.4 MB | [revamp-kits-2012-qld-cup.zip](2012/qld-cup/revamp-kits-2012-qld-cup.zip) |
+| [Representative](2012/representative/README.md) | 5 | 5.6 MB | [revamp-kits-2012-representative.zip](2012/representative/revamp-kits-2012-representative.zip) |
+| [Super League](2012/super-league/README.md) | 28 | 34.3 MB | [revamp-kits-2012-super-league.zip](2012/super-league/revamp-kits-2012-super-league.zip) |
+
+## 2013 (WIP)
+
+Converted from Rugby League Live 2: World Cup Edition (2013). **Work in progress:** chests and backs are done, sleeves are still being refined.
+
+| Pack | Kits | Size | Download |
+| --- | --- | --- | --- |
+| [Internationals](2013/internationals/README.md) | 15 | 20.9 MB | [revamp-kits-2013-internationals.zip](2013/internationals/revamp-kits-2013-internationals.zip) |
+| [NRL](2013/nrl/README.md) | 46 | 57.7 MB | [revamp-kits-2013-nrl.zip](2013/nrl/revamp-kits-2013-nrl.zip) |
+| [Representative](2013/representative/README.md) | 3 | 4.3 MB | [revamp-kits-2013-representative.zip](2013/representative/revamp-kits-2013-representative.zip) |
+| [Super League](2013/super-league/README.md) | 28 | 34.2 MB | [revamp-kits-2013-super-league.zip](2013/super-league/revamp-kits-2013-super-league.zip) |
+
+## 2015 (WIP)
+
+Converted from Rugby League Live 3 (2015). **Work in progress:** chests and backs are done, sleeves are still being refined.
+
+| Pack | Kits | Size | Download |
+| --- | --- | --- | --- |
+| [Championship](2015/championship/README.md) | 24 | 15.6 MB | [revamp-kits-2015-championship.zip](2015/championship/revamp-kits-2015-championship.zip) |
+| [League 1](2015/league-1/README.md) | 16 | 8.5 MB | [revamp-kits-2015-league-1.zip](2015/league-1/revamp-kits-2015-league-1.zip) |
+| [NRL](2015/nrl/README.md) | 73 | 50.0 MB | [revamp-kits-2015-nrl.zip](2015/nrl/revamp-kits-2015-nrl.zip) |
+| [NRL U20 (Holden Cup)](2015/u20/README.md) | 32 | 18.9 MB | [revamp-kits-2015-u20.zip](2015/u20/revamp-kits-2015-u20.zip) |
+| [NSW Cup](2015/nsw-cup/README.md) | 14 | 11.5 MB | [revamp-kits-2015-nsw-cup.zip](2015/nsw-cup/revamp-kits-2015-nsw-cup.zip) |
+| [QLD Cup](2015/qld-cup/README.md) | 27 | 17.6 MB | [revamp-kits-2015-qld-cup.zip](2015/qld-cup/revamp-kits-2015-qld-cup.zip) |
+| [Representative](2015/representative/README.md) | 7 | 3.6 MB | [revamp-kits-2015-representative.zip](2015/representative/revamp-kits-2015-representative.zip) |
+| [Super League](2015/super-league/README.md) | 24 | 16.4 MB | [revamp-kits-2015-super-league.zip](2015/super-league/revamp-kits-2015-super-league.zip) |
 
 ## 2017
 
