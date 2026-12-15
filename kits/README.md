@@ -9,11 +9,12 @@ Kits go in the club's **Kit Library** (Academy > the club > Uniforms > KIT LIBRA
 
 ## Xmas 2026
 
-Knitted Christmas-jumper kits for all 18 NRL clubs, painted by the RL26 Revamp.
+Knitted Christmas-jumper kits for all 18 NRL clubs and all 14 Super League clubs, painted by the RL26 Revamp.
 
 | Pack | Kits | Size | Download |
 | --- | --- | --- | --- |
 | [Xmas 2026 NRL](2026/xmas/README.md) | 18 | 78.2 MB | [revamp-kits-xmas-2026.zip](2026/xmas/revamp-kits-xmas-2026.zip) |
+| [Xmas 2026 Super League](2026/xmas-super-league/README.md) | 14 | 63.0 MB | [revamp-kits-xmas-2026-super-league.zip](2026/xmas-super-league/revamp-kits-xmas-2026-super-league.zip) |
 
 ## 2010 (WIP)
 
