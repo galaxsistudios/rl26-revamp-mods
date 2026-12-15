@@ -8,7 +8,7 @@ Mods for [RL26 Revamp](https://github.com/galaxsistudios/rl26-revamp-releases), 
 
 | Category | What's in it |
 | --- | --- |
-| [Kits](kits/README.md) | Season kit packs: older club, representative and international kits from 2010 to 2024 (2010, 2012, 2013 and 2015 are works in progress, converted from Rugby League Live 1 to 3), split by season and competition, plus the 2019 NRL kits by ajr1501. |
+| [Kits](kits/README.md) | Season kit packs: older club, representative and international kits from 2010 to 2024 (2010, 2012, 2013 and 2015 are works in progress, converted from Rugby League Live 1 to 3), split by season and competition, plus the 2019 NRL kits by ajr1501 and the Xmas 2026 kits for all 18 NRL clubs. |
 | [Balls](balls/README.md) | Match balls from the older Rugby League games (2003 to 2017), one pack per game. |
 
 ## Installing a mod
@@ -56,6 +56,7 @@ For guides and help, join the [RL26 Revamp Discord](https://discord.gg/CWkupaeVB
 - 2017 kits: from Rugby League Live 4, converted to Rugby League 26 by the RL26 Revamp.
 - 2019 NRL kits: designed by **ajr1501** in Rugby League 26.
 - 2020 to 2024 kits: converted to Rugby League 26 by the RL26 Revamp.
+- Xmas 2026 kits: painted by the RL26 Revamp, from an idea by Ngapuhib0i on the RL26 Revamp Discord.
 - Balls: from Rugby League (PS2), Rugby League 3 (Wii) and Rugby League Live 1 to 4, converted to Rugby League 26 by the RL26 Revamp.
 
 Rugby League 26 and the teams' names and kits belong to their owners. This is a fan project, not connected to or approved by them.

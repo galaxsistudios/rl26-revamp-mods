@@ -7,6 +7,14 @@ Season kit packs: kits from earlier seasons (2010 to 2024), one pack per season 
 Kits go in the club's **Kit Library** (Academy > the club > Uniforms > KIT LIBRARY).
 
 
+## Xmas 2026
+
+Knitted Christmas-jumper kits for all 18 NRL clubs, painted by the RL26 Revamp.
+
+| Pack | Kits | Size | Download |
+| --- | --- | --- | --- |
+| [Xmas 2026 NRL](2026/xmas/README.md) | 18 | 78.2 MB | [revamp-kits-xmas-2026.zip](2026/xmas/revamp-kits-xmas-2026.zip) |
+
 ## 2010 (WIP)
 
 Converted from Rugby League Live (2010). **Work in progress:** chests and backs are done, sleeves are still being refined.
