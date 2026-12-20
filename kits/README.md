@@ -99,25 +99,25 @@ Converted from Rugby League Live 3 (2015). **Work in progress:** chests and back
 
 | Pack | Kits | Size | Download |
 | --- | --- | --- | --- |
-| [NRL](2021/nrl/README.md) | 4 | 3.1 MB | [revamp-kits-2021-nrl.zip](2021/nrl/revamp-kits-2021-nrl.zip) |
+| [NRL](2021/nrl/README.md) | - | - | Taken down while some kits are redrawn |
 | [Representative](2021/representative/README.md) | 2 | 0.4 MB | [revamp-kits-2021-representative.zip](2021/representative/revamp-kits-2021-representative.zip) |
 
 ## 2022
 
 | Pack | Kits | Size | Download |
 | --- | --- | --- | --- |
-| [NRL](2022/nrl/README.md) | 57 | 23.7 MB | [revamp-kits-2022-nrl.zip](2022/nrl/revamp-kits-2022-nrl.zip) |
+| [NRL](2022/nrl/README.md) | - | - | Taken down while some kits are redrawn |
 | [Representative](2022/representative/README.md) | 2 | 0.5 MB | [revamp-kits-2022-representative.zip](2022/representative/revamp-kits-2022-representative.zip) |
 
 ## 2023
 
 | Pack | Kits | Size | Download |
 | --- | --- | --- | --- |
-| [NRL](2023/nrl/README.md) | 46 | 16.1 MB | [revamp-kits-2023-nrl.zip](2023/nrl/revamp-kits-2023-nrl.zip) |
+| [NRL](2023/nrl/README.md) | - | - | Taken down while some kits are redrawn |
 | [Representative](2023/representative/README.md) | 4 | 1.8 MB | [revamp-kits-2023-representative.zip](2023/representative/revamp-kits-2023-representative.zip) |
 
 ## 2024
 
 | Pack | Kits | Size | Download |
 | --- | --- | --- | --- |
-| [NRL](2024/nrl/README.md) | 39 | 15.5 MB | [revamp-kits-2024-nrl.zip](2024/nrl/revamp-kits-2024-nrl.zip) |
+| [NRL](2024/nrl/README.md) | - | - | Taken down while some kits are redrawn |
