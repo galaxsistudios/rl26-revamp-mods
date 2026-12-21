@@ -4,6 +4,8 @@ Season kit packs: kits from earlier seasons (2010 to 2024), one pack per season 
 
 > Needs RL26 Revamp 0.0.20 or later. How to install: see the [main page](../README.md).
 
+The 2021 to 2024 kits are drawn with the RL26 Revamp's jersey creator from photos of the real jerseys: the same tool we use for the Super League kits and for kits our artists haven't made yet.
+
 Kits go in the club's **Kit Library** (Academy > the club > Uniforms > KIT LIBRARY).
 
 

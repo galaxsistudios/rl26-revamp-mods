@@ -56,7 +56,7 @@ For guides and help, join the [RL26 Revamp Discord](https://discord.gg/CWkupaeVB
 - 2017 kits: from Rugby League Live 4, converted to Rugby League 26 by the RL26 Revamp.
 - 2019 NRL kits: designed by **ajr1501** in Rugby League 26.
 - 2020 kits: converted to Rugby League 26 by the RL26 Revamp.
-- 2021 to 2024 kits: redrawn by the RL26 Revamp from photos of the real jerseys. Broncos City 2023 artwork by a community modder on Nexus Mods, used with their permission; its street map is map data © OpenStreetMap contributors (ODbL).
+- 2021 to 2024 kits: drawn with the RL26 Revamp's jersey creator from photos of the real jerseys (the same tool we use for the Super League kits and for kits our artists haven't made yet). Broncos City 2023 artwork by a community modder on Nexus Mods, used with their permission; its street map is map data © OpenStreetMap contributors (ODbL).
 - Xmas 2026 kits: painted by the RL26 Revamp, from an idea by Ngapuhib0i on the RL26 Revamp Discord.
 - Balls: from Rugby League (PS2), Rugby League 3 (Wii) and Rugby League Live 1 to 4, converted to Rugby League 26 by the RL26 Revamp.
 

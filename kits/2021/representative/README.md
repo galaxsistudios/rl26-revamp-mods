@@ -6,7 +6,9 @@
 
 ![preview](preview.png)
 
-Credits: 2021 club kits, redrawn by the RL26 Revamp from photos of the real jerseys.
+Credits: 2021 club kits, drawn with the RL26 Revamp's jersey creator from photos of the real jerseys.
+
+Every kit in this pack is drawn with the RL26 Revamp's jersey creator from photos of the real jerseys: the same tool we use for the Super League kits and for kits our artists haven't made yet.
 
 | Club | Kit |
 | --- | --- |
